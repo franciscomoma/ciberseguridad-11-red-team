@@ -120,6 +120,8 @@ Así, el tráfico web que entre por **creavita.franciscomoma.local/enredaderas**
 
 Una vez con el contenedor de **Havoc** en funcionamiento, ya puedo conectar desde el cliente que tengo corriendo en mi portátil a través de 192.168.1.2:40056
 
+![Conexión Cliente](img/conexion_cliente.png)
+
 El listener hay que crearlo indicando el nombre de dominio en lugar de usar 192.168.1.2 porque ahí está escuchando **NGINX** y necesita el nombre para distribuir el tŕafico:
 
 ![Creación listener HAVOC](img/creacion_listener_havoc.png)
